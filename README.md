@@ -31,17 +31,19 @@ Sergio Cortella
 
 <div align="center">
 
-<!-- Substitua "SEU-DEPLOY.vercel.app" pela URL da sua instância / fork compatível com github-readme-stats -->
-<img src="https://SEU-DEPLOY.vercel.app/api?username=reginaldo-projects&show_icons=true&theme=merko&hide_border=true" width="48%" alt="Estatísticas do GitHub">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reginaldo-projects&theme=merko" width="95%" alt="Detalhes do Perfil">
 
-<img src="https://SEU-DEPLOY.vercel.app/api/top-langs/?username=reginaldo-projects&layout=compact&langs_count=8&theme=merko&hide_border=true" width="48%" alt="Linguagens mais utilizadas">
+<br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=reginaldo-projects&theme=merko" width="48%" alt="Repositórios por Linguagem">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=reginaldo-projects&theme=merko" width="48%" alt="Linguagens com mais Commits">
 
 <br><br>
 
 <img src="https://streak-stats.demolab.com?user=reginaldo-projects&theme=merko&hide_border=true" width="95%" alt="GitHub Streak">
 
 </div>
-
 💻 Ferramentas, Tecnologias e Linguagens
 
 <div align="center">
